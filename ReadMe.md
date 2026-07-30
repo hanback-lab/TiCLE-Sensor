@@ -65,4 +65,10 @@
 - [9.1. 동기와 비동기](https://github.com/hanback-lab/TiCLE-Sensor/blob/main/09.%20RT%26NRT/9.1.%20%EB%8F%99%EA%B8%B0%EC%99%80%20%EB%B9%84%EB%8F%99%EA%B8%B0.md)
 
 ### Chapter 10. Physical AI
-- [9.1. 동기와 비동기](https://github.com/hanback-lab/TiCLE-Sensor/blob/main/09.%20RT%26NRT/9.1.%20%EB%8F%99%EA%B8%B0%EC%99%80%20%EB%B9%84%EB%8F%99%EA%B8%B0.md)
+- [10.1. ToF를 활용한 물체 감지](https://github.com/hanback-lab/TiCLE-Sensor/blob/main/10.%20Physical%20AI/10.1.%20ToF%EB%A5%BC%20%ED%99%9C%EC%9A%A9%ED%95%9C%20%EB%AC%BC%EC%B2%B4%EA%B0%90%EC%A7%80.md)
+
+- [10.2. AI Snake Game](https://github.com/hanback-lab/TiCLE-Sensor/blob/main/10.%20Physical%20AI/10.2.%20AI%20Snake%20Game.md)
+
+- [10.3. AI 기반 Gesutre 감지](https://github.com/hanback-lab/TiCLE-Sensor/blob/main/10.%20Physical%20AI/10.3.%20AI%20%EA%B8%B0%EB%B0%98%20Gesutre%20%EA%B0%90%EC%A7%80.md)
+
+- [10.4. AI 기반 Conveyor 검수 시스템](https://github.com/hanback-lab/TiCLE-Sensor/blob/main/10.%20Physical%20AI/10.4.%20AI%20%EA%B8%B0%EB%B0%98%20Conveyor%20%EA%B2%80%EC%88%98%20%EC%8B%9C%EC%8A%A4%ED%85%9C.md)
