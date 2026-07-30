@@ -15,7 +15,9 @@
 
 - [2-4. Piezo Buzzer](https://github.com/hanback-lab/TiCLE-Sensor/blob/main/2.%20Digital%20IO/2.4.%20Piezo%20Buzzer.md)
 
-- [2-5. Pixel Display](https://github.com/hanback-lab/TiCLE-Sensor/blob/main/2.%20Digital%20IO/2.5.%20Pixel%20Display.md)
+- [2-5. RGB LED](https://github.com/hanback-lab/TiCLE-Sensor/blob/main/02.%20Digital%20IO/2.5.%20RGB%20LED.md)
+
+- [2-6. Pixel Display](https://github.com/hanback-lab/TiCLE-Sensor/blob/main/02.%20Digital%20IO/2.6.%20Pixel%20Display.md)
 
 ### Chapter 3. Motor Control
 - [3-1. PWM FET](https://github.com/hanback-lab/TiCLE-Sensor/blob/main/3.%20Motor%20Control/3.1.%20PWM%20FET.md)
@@ -40,10 +42,12 @@
 
 - [5-2. Prox Sensor](https://github.com/hanback-lab/TiCLE-Sensor/blob/main/5.%20Distance%20detection/5.2.%20Prox%20Sensor.md)
 
+- [5-3. 8x8 ToF Sensor](https://github.com/hanback-lab/TiCLE-Sensor/blob/main/05.%20Distance%20detection/5.3.%208x8%20ToF.md)
+
 ### Chapter 6. ID Tracking
 - [6.1. RFID](https://github.com/hanback-lab/TiCLE-Sensor/blob/main/6.%20ID%20Tracking/6.1.%20RFID.md)
 
-- [6.2. Vision](https://github.com/hanback-lab/TiCLE-Sensor/blob/main/06.%20ID%20Tracking/6.2.%20Vision.md)
+- [6.2. Barcode](https://github.com/hanback-lab/TiCLE-Sensor/blob/main/06.%20ID%20Tracking/6.2.%20Barcode.md)
 
 ### Chapter 7.  Environmental sensing
 - [7.1. Environment Sensor](https://github.com/hanback-lab/TiCLE-Sensor/blob/main/07.%20Environmental%20sensing/7.1.%20Environment%20Sensor.md)
@@ -52,7 +56,7 @@
 
 - [7.3. Dust Sensor](https://github.com/hanback-lab/TiCLE-Sensor/blob/main/07.%20Environmental%20sensing/7.3.%20Dust%20Sensor.md)
 
-- [7.4. Acoustic Sensor](https://github.com/hanback-lab/TiCLE-Sensor/blob/main/07.%20Environmental%20sensing/7.4.%20Acoustic%20Sensor.md)
+- [7.4. Digital Mic & Speaker](https://github.com/hanback-lab/TiCLE-Sensor/blob/main/07.%20Environmental%20sensing/7.4.%20Digital%20Mic%20%26%20Speaker.md)
 
 ### Chapter 8. IMU
 - [8-1. IMU](https://github.com/hanback-lab/TiCLE-Sensor/blob/main/08.%20IMU/8.1.%20IMU.md)
@@ -60,3 +64,5 @@
 ### Chapter 9. RT & NRT
 - [9.1. 동기와 비동기](https://github.com/hanback-lab/TiCLE-Sensor/blob/main/09.%20RT%26NRT/9.1.%20%EB%8F%99%EA%B8%B0%EC%99%80%20%EB%B9%84%EB%8F%99%EA%B8%B0.md)
 
+### Chapter 10. Physical AI
+- [9.1. 동기와 비동기](https://github.com/hanback-lab/TiCLE-Sensor/blob/main/09.%20RT%26NRT/9.1.%20%EB%8F%99%EA%B8%B0%EC%99%80%20%EB%B9%84%EB%8F%99%EA%B8%B0.md)
